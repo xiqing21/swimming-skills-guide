@@ -1,0 +1,162 @@
+<mxfile host="Electron" modified="2024-01-01T00:00:00.000Z" agent="Mozilla/5.0" etag="" version="" type="device">
+  <diagram name="游泳技巧学习路径" id="swimming-skills-architecture">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- 标题 -->
+        <mxCell id="title" value="游泳技巧学习路径架构图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="600" y="20" width="400" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- 基础技能层标题 -->
+        <mxCell id="basic-title" value="基础技能层" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#34495e;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 踩水基础 -->
+        <mxCell id="treading-basic" value="踩水基础&lt;br&gt;&lt;br&gt;• 蛙式踩水&lt;br&gt;• 剪刀式踩水&lt;br&gt;• 打水式踩水&lt;br&gt;• 手臂配合&lt;br&gt;• 呼吸控制" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e8;strokeColor=#27ae60;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="50" y="120" width="200" height="120" as="geometry" />
+        </mxCell>
+        
+        <!-- 蛙泳基础 -->
+        <mxCell id="breaststroke-basic" value="蛙泳基础&lt;br&gt;&lt;br&gt;• 腿部蹬水&lt;br&gt;• 手臂划水&lt;br&gt;• 换气技巧&lt;br&gt;• 身体协调&lt;br&gt;• 节奏控制" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e8;strokeColor=#27ae60;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="300" y="120" width="200" height="120" as="geometry" />
+        </mxCell>
+        
+        <!-- 自由泳基础 -->
+        <mxCell id="freestyle-basic" value="自由泳基础&lt;br&gt;&lt;br&gt;• 身体姿态&lt;br&gt;• 基础打腿&lt;br&gt;• 基础划水&lt;br&gt;• 侧身换气&lt;br&gt;• 动作协调" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e8;strokeColor=#27ae60;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="550" y="120" width="200" height="120" as="geometry" />
+        </mxCell>
+        
+        <!-- 中级技能层标题 -->
+        <mxCell id="intermediate-title" value="中级技能层" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#34495e;" vertex="1" parent="1">
+          <mxGeometry x="50" y="280" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 踩水进阶 -->
+        <mxCell id="treading-advanced" value="踩水进阶&lt;br&gt;&lt;br&gt;• 长时间踩水&lt;br&gt;• 动作效率优化&lt;br&gt;• 体力分配&lt;br&gt;• 应急技能" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3cd;strokeColor=#f39c12;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="50" y="320" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- 蛙泳踩水结合 -->
+        <mxCell id="breaststroke-treading" value="蛙泳踩水结合&lt;br&gt;&lt;br&gt;• 姿态转换&lt;br&gt;• 动作过渡&lt;br&gt;• 休息策略&lt;br&gt;• 耐力提升" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3cd;strokeColor=#f39c12;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="300" y="320" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- 自由泳技术提升 -->
+        <mxCell id="freestyle-improvement" value="自由泳技术提升&lt;br&gt;&lt;br&gt;• 划水效率&lt;br&gt;• 呼吸节奏&lt;br&gt;• 身体平衡&lt;br&gt;• 速度控制" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3cd;strokeColor=#f39c12;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="550" y="320" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- 高级技能层标题 -->
+        <mxCell id="advanced-title" value="高级技能层" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#34495e;" vertex="1" parent="1">
+          <mxGeometry x="50" y="460" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 自由泳进阶技术 -->
+        <mxCell id="freestyle-advanced" value="自由泳进阶技术&lt;br&gt;&lt;br&gt;• 高肘划水技术&lt;br&gt;• 身体转体技术&lt;br&gt;• 水中抱水技术&lt;br&gt;• 高效打腿技术&lt;br&gt;• 呼吸节奏控制&lt;br&gt;• 双边呼吸&lt;br&gt;• 技术细节优化" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4edda;strokeColor=#28a745;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="200" y="500" width="300" height="140" as="geometry" />
+        </mxCell>
+        
+        <!-- 综合应用技能 -->
+        <mxCell id="comprehensive-skills" value="综合应用技能&lt;br&gt;&lt;br&gt;• 多泳姿转换&lt;br&gt;• 长距离游泳&lt;br&gt;• 开放水域适应&lt;br&gt;• 救生技能&lt;br&gt;• 竞技技巧&lt;br&gt;• 教学能力&lt;br&gt;• 安全意识" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4edda;strokeColor=#28a745;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="550" y="500" width="200" height="140" as="geometry" />
+        </mxCell>
+        
+        <!-- 专家级技能标题 -->
+        <mxCell id="expert-title" value="专家级技能" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#34495e;" vertex="1" parent="1">
+          <mxGeometry x="50" y="680" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 技术精通 -->
+        <mxCell id="technical-mastery" value="技术精通&lt;br&gt;&lt;br&gt;• 动作完美化&lt;br&gt;• 个人风格形成&lt;br&gt;• 技术创新&lt;br&gt;• 专业指导" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#007bff;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="150" y="720" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- 综合能力 -->
+        <mxCell id="comprehensive-ability" value="综合能力&lt;br&gt;&lt;br&gt;• 全面水性&lt;br&gt;• 应急处理&lt;br&gt;• 专业竞技&lt;br&gt;• 教练资质" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#007bff;strokeWidth=2;align=left;verticalAlign=top;fontSize=12;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="400" y="720" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- 图例框 -->
+        <mxCell id="legend-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#dee2e6;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="120" width="350" height="200" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="legend-title" value="学习路径说明" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#34495e;" vertex="1" parent="1">
+          <mxGeometry x="800" y="130" width="350" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 关键要素框 -->
+        <mxCell id="key-factors-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff5f5;strokeColor=#e53e3e;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="340" width="350" height="180" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="key-factors-title" value="关键成功要素" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#34495e;" vertex="1" parent="1">
+          <mxGeometry x="800" y="350" width="350" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 训练建议框 -->
+        <mxCell id="training-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fff4;strokeColor=#38a169;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="540" width="350" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="training-title" value="训练时间建议" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#34495e;" vertex="1" parent="1">
+          <mxGeometry x="800" y="550" width="350" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 流动连线 - 基础到中级 -->
+        <mxCell id="flow1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="treading-basic" target="treading-advanced">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="flow2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="breaststroke-basic" target="breaststroke-treading">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="flow3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="freestyle-basic" target="freestyle-improvement">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 强关联连线 -->
+        <mxCell id="strong-flow1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#e74c3c;strokeWidth=4;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="treading-basic" target="breaststroke-basic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="strong-flow2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#e74c3c;strokeWidth=4;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="treading-advanced" target="breaststroke-treading">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 中级到高级连线 -->
+        <mxCell id="flow4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="breaststroke-treading" target="freestyle-advanced">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="flow5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="freestyle-improvement" target="comprehensive-skills">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 高级到专家连线 -->
+        <mxCell id="flow6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="freestyle-advanced" target="technical-mastery">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="flow7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="comprehensive-skills" target="comprehensive-ability">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 技能关联连线 -->
+        <mxCell id="flow8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="breaststroke-basic" target="freestyle-basic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="flow9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#95a5a6;strokeWidth=3;endArrow=classic;endFill=1;curved=1;flowAnimation=1;" edge="1" parent="1" source="breaststroke-treading" target="freestyle-improvement">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

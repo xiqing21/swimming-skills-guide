@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #2c3e50; }
+      .section-title { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #34495e; }
+      .basic-box { fill: #e8f5e8; stroke: #27ae60; stroke-width: 2; }
+      .intermediate-box { fill: #fff3cd; stroke: #f39c12; stroke-width: 2; }
+      .advanced-box { fill: #d4edda; stroke: #28a745; stroke-width: 2; }
+      .expert-box { fill: #cce5ff; stroke: #007bff; stroke-width: 2; }
+      .legend-box { fill: #f8f9fa; stroke: #dee2e6; stroke-width: 1; }
+      .key-box { fill: #fff5f5; stroke: #e53e3e; stroke-width: 1; }
+      .text { font-family: Arial, sans-serif; font-size: 12px; fill: #2c3e50; }
+      .arrow { stroke: #3498db; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#3498db" />
+    </marker>
+  </defs>
+  
+  <!-- 标题 -->
+  <text x="600" y="30" text-anchor="middle" class="title">游泳技巧学习路径架构图</text>
+  
+  <!-- 基础技能层 -->
+  <text x="50" y="70" class="section-title">基础技能层</text>
+  
+  <!-- 踩水基础 -->
+  <rect x="50" y="80" width="180" height="120" rx="10" class="basic-box"/>
+  <text x="60" y="100" class="text" font-weight="bold">踩水基础</text>
+  <text x="60" y="120" class="text">• 蛙式踩水</text>
+  <text x="60" y="135" class="text">• 剪刀式踩水</text>
+  <text x="60" y="150" class="text">• 打水式踩水</text>
+  <text x="60" y="165" class="text">• 手臂配合</text>
+  <text x="60" y="180" class="text">• 呼吸控制</text>
+  
+  <!-- 蛙泳基础 -->
+  <rect x="250" y="80" width="180" height="120" rx="10" class="basic-box"/>
+  <text x="260" y="100" class="text" font-weight="bold">蛙泳基础</text>
+  <text x="260" y="120" class="text">• 腿部蹬水</text>
+  <text x="260" y="135" class="text">• 手臂划水</text>
+  <text x="260" y="150" class="text">• 换气技巧</text>
+  <text x="260" y="165" class="text">• 身体协调</text>
+  <text x="260" y="180" class="text">• 节奏控制</text>
+  
+  <!-- 自由泳基础 -->
+  <rect x="450" y="80" width="180" height="120" rx="10" class="basic-box"/>
+  <text x="460" y="100" class="text" font-weight="bold">自由泳基础</text>
+  <text x="460" y="120" class="text">• 身体姿态</text>
+  <text x="460" y="135" class="text">• 基础打腿</text>
+  <text x="460" y="150" class="text">• 基础划水</text>
+  <text x="460" y="165" class="text">• 侧身换气</text>
+  <text x="460" y="180" class="text">• 动作协调</text>
+  
+  <!-- 中级技能层 -->
+  <text x="50" y="250" class="section-title">中级技能层</text>
+  
+  <!-- 踩水进阶 -->
+  <rect x="50" y="260" width="180" height="100" rx="10" class="intermediate-box"/>
+  <text x="60" y="280" class="text" font-weight="bold">踩水进阶</text>
+  <text x="60" y="300" class="text">• 长时间踩水</text>
+  <text x="60" y="315" class="text">• 动作效率优化</text>
+  <text x="60" y="330" class="text">• 体力分配</text>
+  <text x="60" y="345" class="text">• 应急技能</text>
+  
+  <!-- 蛙泳踩水结合 -->
+  <rect x="250" y="260" width="180" height="100" rx="10" class="intermediate-box"/>
+  <text x="260" y="280" class="text" font-weight="bold">蛙泳踩水结合</text>
+  <text x="260" y="300" class="text">• 姿态转换</text>
+  <text x="260" y="315" class="text">• 动作过渡</text>
+  <text x="260" y="330" class="text">• 休息策略</text>
+  <text x="260" y="345" class="text">• 耐力提升</text>
+  
+  <!-- 自由泳技术提升 -->
+  <rect x="450" y="260" width="180" height="100" rx="10" class="intermediate-box"/>
+  <text x="460" y="280" class="text" font-weight="bold">自由泳技术提升</text>
+  <text x="460" y="300" class="text">• 划水效率</text>
+  <text x="460" y="315" class="text">• 呼吸节奏</text>
+  <text x="460" y="330" class="text">• 身体平衡</text>
+  <text x="460" y="345" class="text">• 速度控制</text>
+  
+  <!-- 高级技能层 -->
+  <text x="50" y="410" class="section-title">高级技能层</text>
+  
+  <!-- 自由泳进阶技术 -->
+  <rect x="150" y="420" width="280" height="140" rx="10" class="advanced-box"/>
+  <text x="160" y="440" class="text" font-weight="bold">自由泳进阶技术</text>
+  <text x="160" y="460" class="text">• 高肘划水技术</text>
+  <text x="160" y="475" class="text">• 身体转体技术</text>
+  <text x="160" y="490" class="text">• 水中抱水技术</text>
+  <text x="160" y="505" class="text">• 高效打腿技术</text>
+  <text x="160" y="520" class="text">• 呼吸节奏控制</text>
+  <text x="160" y="535" class="text">• 双边呼吸</text>
+  <text x="160" y="550" class="text">• 技术细节优化</text>
+  
+  <!-- 综合应用技能 -->
+  <rect x="450" y="420" width="180" height="140" rx="10" class="advanced-box"/>
+  <text x="460" y="440" class="text" font-weight="bold">综合应用技能</text>
+  <text x="460" y="460" class="text">• 多泳姿转换</text>
+  <text x="460" y="475" class="text">• 长距离游泳</text>
+  <text x="460" y="490" class="text">• 开放水域适应</text>
+  <text x="460" y="505" class="text">• 救生技能</text>
+  <text x="460" y="520" class="text">• 竞技技巧</text>
+  <text x="460" y="535" class="text">• 教学能力</text>
+  <text x="460" y="550" class="text">• 安全意识</text>
+  
+  <!-- 专家级技能 -->
+  <text x="50" y="610" class="section-title">专家级技能</text>
+  
+  <!-- 技术精通 -->
+  <rect x="150" y="620" width="180" height="100" rx="10" class="expert-box"/>
+  <text x="160" y="640" class="text" font-weight="bold">技术精通</text>
+  <text x="160" y="660" class="text">• 动作完美化</text>
+  <text x="160" y="675" class="text">• 个人风格形成</text>
+  <text x="160" y="690" class="text">• 技术创新</text>
+  <text x="160" y="705" class="text">• 专业指导</text>
+  
+  <!-- 综合能力 -->
+  <rect x="350" y="620" width="180" height="100" rx="10" class="expert-box"/>
+  <text x="360" y="640" class="text" font-weight="bold">综合能力</text>
+  <text x="360" y="660" class="text">• 全面水性</text>
+  <text x="360" y="675" class="text">• 应急处理</text>
+  <text x="360" y="690" class="text">• 专业竞技</text>
+  <text x="360" y="705" class="text">• 教练资质</text>
+  
+  <!-- 学习路径说明 -->
+  <rect x="680" y="80" width="300" height="200" rx="10" class="legend-box"/>
+  <text x="830" y="100" text-anchor="middle" class="section-title">学习路径说明</text>
+  <text x="690" y="125" class="text">1. 基础技能层：掌握基本动作</text>
+  <text x="690" y="140" class="text">2. 中级技能层：技术提升与结合</text>
+  <text x="690" y="155" class="text">3. 高级技能层：专业技术掌握</text>
+  <text x="690" y="170" class="text">4. 专家级技能：技术精通与创新</text>
+  <text x="690" y="195" class="text">建议学习时间：</text>
+  <text x="690" y="210" class="text">• 基础层：2-3个月</text>
+  <text x="690" y="225" class="text">• 中级层：3-6个月</text>
+  <text x="690" y="240" class="text">• 高级层：6-12个月</text>
+  <text x="690" y="255" class="text">• 专家级：1年以上</text>
+  
+  <!-- 关键成功要素 -->
+  <rect x="680" y="300" width="300" height="180" rx="10" class="key-box"/>
+  <text x="830" y="320" text-anchor="middle" class="section-title">关键成功要素</text>
+  <text x="690" y="345" class="text">✓ 循序渐进，不急于求成</text>
+  <text x="690" y="360" class="text">✓ 重视基础动作的标准性</text>
+  <text x="690" y="375" class="text">✓ 保持规律的练习频率</text>
+  <text x="690" y="390" class="text">✓ 及时纠正错误动作</text>
+  <text x="690" y="405" class="text">✓ 注重水感的培养</text>
+  <text x="690" y="420" class="text">✓ 结合理论与实践</text>
+  <text x="690" y="435" class="text">✓ 寻求专业指导</text>
+  <text x="690" y="450" class="text">✓ 保持安全意识</text>
+  <text x="690" y="465" class="text">✓ 享受游泳的乐趣</text>
+  
+  <!-- 流动连线 -->
+  <path d="M 140 200 Q 140 230 140 260" class="arrow"/>
+  <path d="M 340 200 Q 340 230 340 260" class="arrow"/>
+  <path d="M 540 200 Q 540 230 540 260" class="arrow"/>
+  
+  <path d="M 140 360 Q 200 390 290 420" class="arrow"/>
+  <path d="M 340 360 Q 340 390 290 420" class="arrow"/>
+  <path d="M 540 360 Q 500 390 540 420" class="arrow"/>
+  
+  <path d="M 290 560 Q 290 590 240 620" class="arrow"/>
+  <path d="M 540 560 Q 500 590 440 620" class="arrow"/>
+  
+  <path d="M 240 720 Q 290 750 440 720" class="arrow"/>
+  
+</svg>
